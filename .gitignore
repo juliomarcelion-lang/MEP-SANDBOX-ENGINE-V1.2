@@ -4,6 +4,15 @@
 /obj/
 /out/
 
+# Third-party/vendor bundles and archives
+/external/
+/downloads/
+/runtime/mesa/x64/
+/runtime/mesa/x86/
+*.zip
+*.7z
+*.rar
+
 # CMake
 CMakeCache.txt
 CMakeFiles/
