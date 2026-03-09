@@ -1,0 +1,56 @@
+https://github.com/juliomarcelion-lang/MEP-SANDBOX-ENGINE-V1.2
+
+HELP ME DO THIS
+
+Let’s get your two-computer setup officially linked up. Since you have Visual Studio Code running on both machines, using the built-in terminal is the most foolproof way to lock this in.
+
+Here is exactly how to sync your project so an update on one computer instantly updates the other:
+
+### Phase 1: Create the "Cloud Box"
+
+1. Log into GitHub in your web browser.
+2. Click the **+** icon in the top right corner and select **New repository**.
+3. Give it a name (like `MyOpenGLEngine`). Leave the options for "README" and ".gitignore" completely unchecked for now.
+4. Click **Create repository**.
+5. Keep that page open. You will need the URL it gives you, which will look something like `https://github.com/FugthChat/MyOpenGLEngine.git`.
+
+### Phase 2: Send Code from Computer A (Where the files are right now)
+
+1. Open your project folder in **VS Code** on the computer that currently holds your code.
+2. Open the terminal inside VS Code by pressing **`Ctrl` + `~**` (the key above Tab).
+3. Type these commands one by one, hitting **Enter** after each:
+* `git init` (Turns the folder into a Git tracking project)
+* `git add .` (Stages all your files. Don't forget the space and the period!)
+* `git commit -m "First upload"` (Saves the snapshot locally)
+* `git branch -M main` (Makes sure your main branch is named correctly)
+* `git remote add origin [PASTE YOUR GITHUB URL HERE]` (Tells the computer where to send the files)
+* `git push -u origin main` (Fires the code up to GitHub)
+
+
+
+### Phase 3: Download to Computer B (The empty one)
+
+1. Go to your second computer and open **VS Code**.
+2. Open the terminal (**`Ctrl` + `~**`).
+3. Use the `cd` command to navigate to where you want the folder to live (like `cd Desktop`).
+4. Type: `git clone [PASTE YOUR GITHUB URL HERE]`
+5. Hit **Enter**.
+
+**Boom.** A brand-new folder with all your code will instantly download onto Computer B.
+
+---
+
+### The Daily Sync Routine
+
+Now that the two computers are linked via GitHub, your workflow is simple:
+
+* **When you are done working on either computer:**
+Open the terminal and type:
+`git add .`
+`git commit -m "updated something"`
+`git push`
+* **Before you start working on the other computer:**
+Open the terminal and type:
+`git pull` (This grabs whatever changes you pushed from the first machine).
+
+Would you like me to walk you through setting up a `.gitignore` file next so it doesn't accidentally sync heavy, useless build files back and forth?
